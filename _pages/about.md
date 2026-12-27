@@ -23,11 +23,11 @@ My long-term goal is to establish the **systems foundations for physical intelli
 
 My work to date spans three areas:
 
-- **Time-Sensitive LLM Inference and Serving** (<a href="https://arxiv.org/pdf/2412.18695" target="_blank" rel="noopener noreferrer">TimelyLLM</a>, <a href="https://arxiv.org/pdf/2312.14950" target="_blank" rel="noopener noreferrer">TypeFly</a>)
+- **Time-Sensitive LLM Inference and Serving** (<a href="https://dl.acm.org/doi/10.1145/3745756.3809203" target="_blank" rel="noopener noreferrer">TimelyLLM</a>, <a href="https://arxiv.org/pdf/2312.14950" target="_blank" rel="noopener noreferrer">TypeFly</a>)
 - **Real-Time and Distributed Edge AI** (<a href="https://neawhen.github.io/neiwen.github.io/assets/pdf/blastnet_sensys2022.pdf" target="_blank" rel="noopener noreferrer">BlastNet</a>, <a href="https://dl.acm.org/doi/pdf/10.1145/3485730.3485938" target="_blank" rel="noopener noreferrer">RT-mDL</a>, <a href="https://dl.acm.org/doi/pdf/10.1145/3636534.3649352" target="_blank" rel="noopener noreferrer">Soar</a>, <a href="https://dl.acm.org/doi/pdf/10.1145/3583120.3586955" target="_blank" rel="noopener noreferrer">CoEdge</a>)
 - **Reliable LLM Reinforcement Learning** (<a href="https://arxiv.org/abs/2605.14220" target="_blank" rel="noopener noreferrer">VeXact</a>, <a href="https://arxiv.org/abs/2609.36830" target="_blank" rel="noopener noreferrer">PACE</a>)
 
-My work has been recognized with the ACM MobiSys 2026 Best Paper Award Runner-Up and Best Artifact Award Runner-Up, ACM GetMobile Highlights, ACM MobiSys 2025 Rising Star, ACM MobiCom 2024 Best Artifact Award Runner-Up, and ACM SenSys 2022 Best Paper Award Finalist.
+My work has been recognized with the ACM MobiSys 2026 **Best Paper Award Runner-Up** and **Best Artifact Award Runner-Up**, **ACM GetMobile Highlights**, ACM MobiSys 2025 **Rising Star**, ACM MobiCom 2024 **Best Artifact Award Runner-Up**, and ACM SenSys 2022 **Best Paper Award Finalist**.
 
 I serve on the Boards of Distinguished Reviewers for ACM TIoT and ACM TOSN. I have also served as General Co-Chair of FMSys 2025, TPC Co-Chair of FMSys 2024, and a program committee member for SenSys, ICPADS, and CHASE, among others.
 

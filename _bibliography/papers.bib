@@ -52,25 +52,49 @@
   selected={true},
   title={TimelyLLM: Time-sensitive LLM Serving System for Physical-I/O Limited Agents},
   author={Ling, Neiwen and Chen, Guojun and Khandelwal, Anurag and Zhong, Lin},
-  abstract={Large Language Models (LLMs) such as GPT-4 and Llama3 can already comprehend complex commands and process diverse tasks. This advancement facilitates their application in controlling drones and robots for various tasks. However, existing LLM serving systems typically employ a first-come, first-served (FCFS) batching mechanism, which fails to address the time-sensitive requirements of robotic applications. To address it, this paper proposes a new system named TimelyLLM serving multiple robotic agents with time-sensitive requests.
-  TimelyLLM introduces novel mechanisms of segmented generation and scheduling that optimally leverage redundancy between robot plan generation and execution phases.
-  We report an implementation of TimelyLLM on a widely-used LLM serving framework and evaluate it on a range of robotic applications. Our evaluation shows that TimelyLLM improves the time utility up to 1.97x, and reduces the overall waiting time by 84%.},
+  abstract={Large Language Models (LLMs) are increasingly integrated into Physical-I/O limited agents, such as robots and voice assistants, which execute outputs sequentially. However, existing LLM serving systems typically employ a throughput-oriented batching mechanism, ignoring the large gap between LLM generation speed and the constrained physical I/O rates of agents, thus wasting execution slack and worsening resource contention. Besides, they treat all tokens equally and cannot anticipate the execution implications of different content, preventing scheduling aligned with agent-side behavior. To address it, we propose a new system named TimelyLLM that coordinates LLM generation with the physical behavior of agents. TimelyLLM introduces a novel segmented generation and scheduling mechanism, strategically leveraging the time gap between agent plan generation and execution to reduce contention and improve response latency under multi-agent workloads. We implement TimelyLLM on top of a widely-used LLM serving framework. We also build a dataset collection system to construct serving workloads from real-world robots, including drones, robot arms, and quadruped robots. Our evaluation demonstrates that TimelyLLM improves the time utility up to 1.52×, and reduces the overall waiting time by 84\%.},
   year={2026},
   award={Best Paper Award Runner-Up and Best Artifact Award Runner-Up},
-  featured={Featured Paper},
+  featured={Featured Paper · ACM GetMobile Highlight},
   journal={The 24th ACM International Conference on Mobile Systems, Applications, and Services (ACM MobiSys 2026)},
-  html={https://arxiv.org/abs/2412.18695},
+  doi={10.1145/3745756.3809203},
+  html={https://dl.acm.org/doi/10.1145/3745756.3809203},
+  html_label={ACM},
 }
 
 @article{2026vexact,
-  abbr={arxiv},
+  abbr={ICLR'27},
   selected={true},
-  title={Diagnosing Training Inference Mismatch in LLM Reinforcement Learning},
+  title={Diagnosing Training Inference Mismatch in LLM Reinforcement Learning via a Zero-Mismatch Reference},
   author={Zhong(co-primary), Tianle and Ling(co-primary), Neiwen and Pi, Yifan and Wei, Zijun and Yu, Tianshu and Fox, Geoffrey and Wu, Peng and Yu, Xiao},
   abstract={Modern LLM RL systems separate rollout generation from policy optimization. These two stages are expected to produce token probabilities that match exactly. However, implementation differences can make them assign different values to the same sequence under the same model weights, inducing Training-Inference Mismatch (TIM). TIM is difficult to inspect because it is entangled with off-policy drift and common stabilization mechanisms. In this work, we isolate TIM in a zero-mismatch diagnostic setting (VeXact), and show that small token-level numerical disagreements can independently cause training collapse. We further show that TIM changes the effective optimization problem, and identify a set of remedies that could mitigate TIM. Our results suggest that TIM is not benign numerical noise, but a systems-level perturbation that should be treated as a first-order factor in analyzing LLM RL stability.},
-  year={2026},
-  journal={arXiv preprint arXiv:2605.14220},
-  html={https://arxiv.org/abs/2605.14220},
+  year={2027},
+  journal={The 15th International Conference on Learning Representations (ICLR 2027)},
+  arxiv={2605.14220},
+  code={https://github.com/verl-project/vexact},
+}
+
+@article{2027pace,
+  abbr={ICLR'27},
+  selected={true},
+  title={Where Does Staleness Accumulate? Pool Aware Effective Staleness Control for Asynchronous RL in LLM Post-Training},
+  author={Li, Chenliang and Ling, Neiwen and Wei, Zijun and Garcia, Alfredo},
+  author_note={Corresponding author},
+  abstract={Fully asynchronous reinforcement learning (RL) improves resource utilization in large language model post-training by overlapping rollout generation with policy optimization, but it also introduces policy lag as trajectories are generated and queued while the trainer continues to update. We study how this lag accumulates over a trajectory's lifetime and how it can be controlled without sacrificing the wall-clock benefits of asynchronous execution. We decompose trajectory staleness into Generation Staleness, accumulated before rollout completion, and Waiting Staleness, accumulated after a completed trajectory enters the pool. Motivated by this decomposition, we introduce PACE (Pool-Aware Control of Effective Staleness). PACE converts excess pool occupancy into an adaptive rejection budget and ranks completed trajectories using an effective-staleness score that combines Waiting Staleness with prefix-aware Generation Staleness. This avoids penalizing long or interrupted rollouts solely because they span multiple policy versions. In single-turn mathematical reasoning, PACE improves the six-benchmark average validation accuracy by 18.7\% over unfiltered asynchronous RL at the same wall-clock budget and matches synchronous RL performance with 47.1\% less GPU time. PACE also improves validation performance in multi-turn tool-integrated reasoning, outperforming both synchronous and unfiltered asynchronous RL. Further experiments with the mixture-of-experts model and an alternative RL algorithm support its applicability across model architectures and training algorithms.},
+  year={2027},
+  journal={The 15th International Conference on Learning Representations (ICLR 2027)},
+  arxiv={2609.36830},
+}
+
+@article{2025chatfly,
+  abbr={TMC'25},
+  selected={true},
+  title={TypeFly: Low-Latency Drone Planning with Large Language Models},
+  author={Chen, Guojun and Yu, Xiaojing and Ling, Neiwen and Zhong, Lin},
+  abstract={Recent advancements in robot planning using large language models (LLMs) have demonstrated significant potential, primarily due to LLMs' capabilities to understand natural language commands and generate executable plans in various languages. However, in time-sensitive and interactive applications involving mobile robots, particularly drones, the sequential token generation process inherent to LLMs introduces substantial latency, i.e. response time, during the control plan generation. In this paper, we present a system called TypeFly that tackles this latency problem using a combination of a novel programming language called MiniSpec and its runtime to reduce both the response time and generation time for the robot plan. That is, instead of asking an LLM to write a program (robotic plan) in the popular but verbose Python, TypeFly gets it to do it in MiniSpec specially designed for token efficiency and stream interpreting. Using a set of challenging drone tasks, we show that design choices made by TypeFly can reduce the average response time to 74% compared to existing works and provide a more consistent user experience, enabling responsive and intelligent LLM-based drone control.},
+  year={2025},
+  journal={IEEE Transactions on Mobile Computing (IEEE TMC 2025)},
+  html={https://ieeexplore.ieee.org/document/10970379},
 }
 
 @article{2024typefly,
@@ -87,25 +111,6 @@
   html={https://arxiv.org/abs/2312.14950},
 }
 
-
-@article{ling2021rt,
-  abbr={SenSys'21},
-  title={RT-mDL: Supporting Real-Time Mixed Deep Learning Tasks on Edge Platforms},
-  author={Ling, Neiwen and Wang, Kai and He, Yuze and Xing, Guoliang and Xie, Daqi},
-  abstract={Recent years have witnessed an emerging class of real-time applications, e.g., autonomous driving, in which resource-constrained edge platforms need to execute a set of real-time mixed Deep Learning (DL) tasks concurrently. Such an application paradigm poses major challenges due to the huge compute workload of deep neural network models, diverse performance requirements of different tasks, and the lack of real-time support from existing DL frameworks. In this paper, we present RT-mDL, a novel framework to support mixed real-time DL tasks on edge platform with heterogeneous CPU and GPU resource. 
-  RT-mDL aims to optimize the mixed DL task execution to meet their diverse real-time/accuracy requirements by exploiting unique compute characteristics of DL tasks. RT-mDL employs a novel storage-bounded model scaling method to generate a series of model variants, and systematically optimizes the DL task execution by joint model variants selection and task priority assignment. To improve the CPU/GPU utilization of mixed DL tasks, RT-mDL also includes a new priority-based scheduler which employs a GPU packing mechanism and executes the CPU/GPU tasks independently.
-  Our implementation on an F1/10 autonomous driving testbed shows that, RT-mDL can enable multiple concurrent DL tasks to achieve satisfactory real-time performance in traffic light detection and sign recognition. Moreover, compared to state-of-the-art baselines, RT-mDL can reduce deadline missing rate by 40.12\% while only sacrificing 1.7\% model accuracy. 
-  },
-  journal={The 19th ACM Conference on Embedded Networked Sensor Systems (ACM SenSys 2021)},
-  pages={1--14},
-  year={2021},
-  doi={10.1145/3485730.3485938},
-  html={https://dl.acm.org/doi/10.1145/3485730.3485938},
-  pdf={RT-mDL_SenSys2021.pdf},
-  video={https://www.youtube.com/watch?v=9Hh1NOyXqPU&t=8s},
-  demo={https://www.youtube.com/watch?v=7-_t1MrIo04},
-  slides={RT-mDL-slides.pdf}
-}
 
 @article{2024soar,
   abbr={MobiCom'24},
@@ -146,6 +151,26 @@
   pdf = {blastnet_sensys2022.pdf},
   html={https://dl.acm.org/doi/abs/10.1145/3560905.3568520},
   slides={Blastnet-slides.pdf}
+}
+
+@article{ling2021rt,
+  abbr={SenSys'21},
+  selected={true},
+  title={RT-mDL: Supporting Real-Time Mixed Deep Learning Tasks on Edge Platforms},
+  author={Ling, Neiwen and Wang, Kai and He, Yuze and Xing, Guoliang and Xie, Daqi},
+  abstract={Recent years have witnessed an emerging class of real-time applications, e.g., autonomous driving, in which resource-constrained edge platforms need to execute a set of real-time mixed Deep Learning (DL) tasks concurrently. Such an application paradigm poses major challenges due to the huge compute workload of deep neural network models, diverse performance requirements of different tasks, and the lack of real-time support from existing DL frameworks. In this paper, we present RT-mDL, a novel framework to support mixed real-time DL tasks on edge platform with heterogeneous CPU and GPU resource.
+  RT-mDL aims to optimize the mixed DL task execution to meet their diverse real-time/accuracy requirements by exploiting unique compute characteristics of DL tasks. RT-mDL employs a novel storage-bounded model scaling method to generate a series of model variants, and systematically optimizes the DL task execution by joint model variants selection and task priority assignment. To improve the CPU/GPU utilization of mixed DL tasks, RT-mDL also includes a new priority-based scheduler which employs a GPU packing mechanism and executes the CPU/GPU tasks independently.
+  Our implementation on an F1/10 autonomous driving testbed shows that, RT-mDL can enable multiple concurrent DL tasks to achieve satisfactory real-time performance in traffic light detection and sign recognition. Moreover, compared to state-of-the-art baselines, RT-mDL can reduce deadline missing rate by 40.12\% while only sacrificing 1.7\% model accuracy.
+  },
+  journal={The 19th ACM Conference on Embedded Networked Sensor Systems (ACM SenSys 2021)},
+  pages={1--14},
+  year={2021},
+  doi={10.1145/3485730.3485938},
+  html={https://dl.acm.org/doi/10.1145/3485730.3485938},
+  pdf={RT-mDL_SenSys2021.pdf},
+  video={https://www.youtube.com/watch?v=9Hh1NOyXqPU&t=8s},
+  demo={https://www.youtube.com/watch?v=7-_t1MrIo04},
+  slides={RT-mDL-slides.pdf}
 }
 
 @article{ling2025tmc,
@@ -193,17 +218,6 @@
   pdf={coedge_ipsn23.pdf},
   html={https://dl.acm.org/doi/10.1145/3583120.3586955},
   slides={CoEdge_slides.pdf}
-}
-
-@article{2025chatfly,
-  abbr={TMC'25},
-  selected={true},
-  title={TypeFly: Low-Latency Drone Planning with Large Language Models},
-  author={Chen, Guojun and Yu, Xiaojing and Ling, Neiwen and Zhong, Lin},
-  abstract={Recent advancements in robot planning using large language models (LLMs) have demonstrated significant potential, primarily due to LLMs' capabilities to understand natural language commands and generate executable plans in various languages. However, in time-sensitive and interactive applications involving mobile robots, particularly drones, the sequential token generation process inherent to LLMs introduces substantial latency, i.e. response time, during the control plan generation. In this paper, we present a system called TypeFly that tackles this latency problem using a combination of a novel programming language called MiniSpec and its runtime to reduce both the response time and generation time for the robot plan. That is, instead of asking an LLM to write a program (robotic plan) in the popular but verbose Python, TypeFly gets it to do it in MiniSpec specially designed for token efficiency and stream interpreting. Using a set of challenging drone tasks, we show that design choices made by TypeFly can reduce the average response time to 74% compared to existing works and provide a more consistent user experience, enabling responsive and intelligent LLM-based drone control.},
-  year={2025},
-  journal={IEEE Transactions on Mobile Computing (IEEE TMC 2025)},
-  html={https://ieeexplore.ieee.org/document/10970379},
 }
 
 
