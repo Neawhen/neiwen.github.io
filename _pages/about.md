@@ -17,20 +17,21 @@ selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
 
+I am a Senior Research Scientist at ByteDance Seed, where I work on systems for LLM inference and reinforcement learning. Previously, I was a Postdoctoral Associate in the Efficient Computing Lab at Yale University, working with Prof. Lin Zhong. I received my Ph.D. in Information Engineering from The Chinese University of Hong Kong in 2022, advised by Prof. Guoliang Xing.
 
+My long-term goal is to establish the **systems foundations for physical intelligence** by co-designing learning, inference, and execution. I study how the timing of inference and execution shapes an agent’s ability to act effectively in a dynamic physical world, and how the numerical and temporal properties of computation affect the reliability of learning.
 
-Neiwen Ling is a Senior Research Scientist working on LLM systems at ByteDance. Previously, she was a Postdoctoral Associate in the Efficient Computing Lab at Yale, working with <a href="https://www.linzhong.org/" target="_blank" rel="noopener noreferrer">Prof. Lin Zhong</a>. She completed her Ph.D.(2022) at the Chinese University of Hong Kong, under the supervision of <a href="https://staff.ie.cuhk.edu.hk/~glxing/" target="_blank" rel="noopener noreferrer">Prof. Guoliang Xing</a>.
+My work to date spans three areas:
 
-Her research interests lie at the intersection of Edge Computing, Machine Learning, Cyber-Physical Systems(CPS)/Internet of Things(IoT), and Real-time Systems, with a focus on developing **time-sensitive AI systems** for **physical agents**.
-These systems have broad applications, including **autonomous driving, robotics, and smart cities**.
+- **Time-Sensitive LLM Inference and Serving** (<a href="https://arxiv.org/pdf/2412.18695" target="_blank" rel="noopener noreferrer">TimelyLLM</a>, <a href="https://arxiv.org/pdf/2312.14950" target="_blank" rel="noopener noreferrer">TypeFly</a>)
+- **Real-Time and Distributed Edge AI** (<a href="https://neawhen.github.io/neiwen.github.io/assets/pdf/blastnet_sensys2022.pdf" target="_blank" rel="noopener noreferrer">BlastNet</a>, <a href="https://dl.acm.org/doi/pdf/10.1145/3485730.3485938" target="_blank" rel="noopener noreferrer">RT-mDL</a>, <a href="https://dl.acm.org/doi/pdf/10.1145/3636534.3649352" target="_blank" rel="noopener noreferrer">Soar</a>, <a href="https://dl.acm.org/doi/pdf/10.1145/3583120.3586955" target="_blank" rel="noopener noreferrer">CoEdge</a>)
+- **Reliable LLM Reinforcement Learning** (<a href="https://arxiv.org/abs/2605.14220" target="_blank" rel="noopener noreferrer">VeXact</a>, <a href="https://arxiv.org/abs/2609.36830" target="_blank" rel="noopener noreferrer">PACE</a>)
 
-- Systems for LLM, Time-Sensitive LLM in CPS ( <a href="https://arxiv.org/pdf/2412.18695" target="_blank" rel="noopener noreferrer"> TimelyLLM </a>,  <a href="https://arxiv.org/pdf/2312.14950" target="_blank" rel="noopener noreferrer"> TypeFly </a>)
-- Concurrent DNN on Edge Platforms, Time-Sensitive DNN ( <a href="https://neawhen.github.io/neiwen.github.io/assets/pdf/blastnet_sensys2022.pdf" target="_blank" rel="noopener noreferrer"> BlastNet </a>,  <a href="https://dl.acm.org/doi/pdf/10.1145/3485730.3485938" target="_blank" rel="noopener noreferrer"> RT-mDL </a>)
-- Distributed DNN, Cooperative Edge Computing (<a href="https://dl.acm.org/doi/pdf/10.1145/3636534.3649352" target="_blank" rel="noopener noreferrer"> Soar </a>, <a href="https://dl.acm.org/doi/pdf/10.1145/3583120.3586955" target="_blank" rel="noopener noreferrer"> CoEdge </a>)
+My work has been recognized with the ACM MobiSys 2026 Best Paper Award Runner-Up and Best Artifact Award Runner-Up, ACM GetMobile Highlights, ACM MobiSys 2025 Rising Star, ACM MobiCom 2024 Best Artifact Award Runner-Up, and ACM SenSys 2022 Best Paper Award Finalist.
 
-She has published papers at several ACM/IEEE flagship conferences (e.g., SenSys, MobiCom, MobiSys, IPSN, and IoTDI), and received the ACM MobiSys 2026 **Best Paper Award Runner-Up** and **Best Artifact Award Runner-Up**, the ACM MobiSys 2025 **Rising Star**, the ACM MobiCom 2024 **Best Artifact Award Runner-Up**, the ACM SenSys 2022 **Best Paper Award Finalist**, and the ACM SenSys 2022 **Best Poster Award**. She serves on the Board of Distinguished Reviewers for ACM TIoT and ACM TOSN, and as program committee member/organizer for SenSys, FMSys, ICPADS, CHASE, among others.
+I serve on the Boards of Distinguished Reviewers for ACM TIoT and ACM TOSN. I have also served as General Co-Chair of FMSys 2025, TPC Co-Chair of FMSys 2024, and a program committee member for SenSys, ICPADS, and CHASE, among others.
 
-<a href="https://neawhen.github.io/neiwen.github.io/assets/pdf/CV_Neiwen.pdf" target="_blank" rel="noopener noreferrer"> CV </a> / <a href="https://neawhen.github.io/neiwen.github.io/projects/" target="_blank" rel="noopener noreferrer"> Projects </a> / <a href="https://scholar.google.com/citations?user=ZtX9kXYAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer"> Google Scholar </a>
+<a href="https://neawhen.github.io/neiwen.github.io/projects/" target="_blank" rel="noopener noreferrer"> Projects </a> / <a href="https://scholar.google.com/citations?user=ZtX9kXYAAAAJ&hl=zh-CN" target="_blank" rel="noopener noreferrer"> Google Scholar </a>
 
 <a href="https://www.linkedin.com/in/neiwen-ling-1b115a170/?originalSubdomain=hk" target="_blank" rel="noopener noreferrer"> Linkedin </a> / Email: neiwen.ling@yale.edu
 
