@@ -61,7 +61,7 @@
               {%- if forloop.last and author_array_limit == author_array_size -%}and&nbsp;{%- endif -%}
             {%- endif -%}
             {%- if author_is_self -%}
-              <strong>{{author.first}} {{author.last}}</strong>
+              <strong>{{author.first}} {{author.last}}</strong>{% if entry.author_note %} ({{ entry.author_note }}){% endif %}
             {%- else -%}
               {%- if coauthor_url -%}
                 <a href="{{coauthor_url}}">{{author.first}} {{author.last}}</a>
@@ -103,9 +103,6 @@
             >{{more_authors_hide}}</span>
           {%- endif -%}
 
-          {%- if entry.author_note %}
-            <small class="d-block">{{ entry.author_note }}</small>
-          {%- endif %}
           </div>
 
           <!-- Journal/Book title and date -->
